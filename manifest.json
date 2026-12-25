@@ -1,0 +1,30 @@
+{
+  "Name": "Stardew Access Gamepad",
+  "Author": "Demifiend221",
+  "Version": "1.4.1",
+  "Description": "Play Stardew Valley with Stardew Access on a controller: object tracker, tile browser, grid walking and a spoken quick menu.",
+  "UniqueID": "Demifiend221.StardewAccessGamepad",
+  "EntryDll": "StardewAccessGamepad.dll",
+  "MinimumApiVersion": "4.5.1",
+  "MinimumGameVersion": "1.6.15",
+  "UpdateKeys": [ "GitHub:Demifiend221/StardewAccessGamepad" ],
+  "Dependencies": [
+    {
+      "UniqueID": "shoaib.stardewaccess",
+      "MinimumVersion": "1.7.0-beta.2",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "cantorsdust.TimeSpeed",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Siweipancc.AutoMeleeAttack",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "net.eidee.stardew_valley.easy_fishing",
+      "IsRequired": false
+    }
+  ]
+}
